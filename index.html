@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muluye Berihun | Portfolio</title>
+    <style>
+        :root { --primary: #0f172a; --accent: #2563eb; --bg: #f8fafc; --card: #ffffff; --text: #1e293b; --muted: #64748b; --border: #e2e8f0; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; }
+        a { text-decoration: none; color: var(--accent); }
+        header { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+        .nav { max-width: 1050px; margin: 0 auto; padding: 1rem 1.25rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 700; font-size: 1.2rem; color: var(--primary); }
+        nav a { margin-left: 1rem; color: var(--text); font-weight: 500; font-size: 0.9rem; }
+        .hero { background: linear-gradient(135deg, #0f172a, #1e293b); color: #fff; padding: 4.5rem 1.25rem; text-align: center; }
+        .hero h1 { font-size: 2.4rem; margin-bottom: 0.5rem; }
+        .subtitle { font-size: 1.1rem; color: #93c5fd; font-weight: 500; margin-bottom: 1rem; }
+        .hero p { max-width: 650px; margin: 0 auto 1.75rem; color: #cbd5e1; }
+        .btns { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+        .btn { padding: 0.7rem 1.35rem; border-radius: 6px; font-weight: 600; }
+        .btn-p { background: var(--accent); color: #fff; }
+        .btn-o { border: 1px solid #94a3b8; color: #fff; }
+        section { max-width: 1050px; margin: 0 auto; padding: 3.5rem 1.25rem; }
+        h2 { font-size: 1.65rem; color: var(--primary); margin-bottom: 1.25rem; border-bottom: 3px solid var(--accent); display: inline-block; padding-bottom: 0.2rem; }
+        .box { background: var(--card); padding: 1.5rem; border-radius: 10px; border: 1px solid var(--border); margin-bottom: 1.25rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+        .tag { display: inline-block; background: #eff6ff; color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.5rem; }
+        ul { padding-left: 1.2rem; color: var(--muted); margin-top: 0.5rem; }
+        li { margin-bottom: 0.35rem; }
+        .contact { background: var(--primary); color: #fff; padding: 2.5rem 1.5rem; border-radius: 12px; text-align: center; }
+        .contact h2 { color: #fff; border-color: #60a5fa; }
+        .clinks { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 1.25rem; }
+        .clinks a, .clinks span { color: #e2e8f0; }
+        footer { text-align: center; padding: 1.5rem; color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+<header>
+    <div class="nav">
+        <div class="logo">Muluye Berihun</div>
+        <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    </div>
+</header>
+<div class="hero">
+    <h1>Muluye Berihun</h1>
+    <div class="subtitle">Full-Stack Software Developer | IT & ERP Specialist | UI/UX Designer</div>
+    <p>Bridging enterprise IT operations, .NET backend engineering, and user-centered design to build scalable digital solutions.</p>
+    <div class="btns">
+        <a href="#projects" class="btn btn-p">View Projects</a>
+        <a href="https://github.com" target="_blank" class="btn btn-o">GitHub</a>
+        <a href="#contact" class="btn btn-o">Contact Me</a>
+    </div>
+</div>
+<section id="about">
+    <h2>About Me</h2>
+    <div class="box">
+        <p>I am an Electrical and Computer Engineering graduate with hands-on experience as an <strong>IT Officer at Unilever Ethiopia PLC</strong>, alongside a strong background in full-stack software development and UI/UX design.</p>
+        <p style="margin-top:0.75rem;">My work spans managing enterprise ERP systems (S&D Pro), building backend architectures with <strong>.NET</strong> and <strong>SQL Server</strong>, developing embedded hardware-software integrations, and crafting clean mobile and web interfaces in <strong>Figma</strong>.</p>
+    </div>
+</section>
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+        <div class="box"><h3>Software & Backend</h3><ul><li>C#, .NET Framework / .NET Core, REST APIs</li><li>Full-Stack Web (HTML, CSS, JavaScript)</li><li>C++ & Embedded Systems</li></ul></div>
+        <div class="box"><h3>Database & ERP</h3><ul><li>Microsoft SQL Server & T-SQL</li><li>SQL Server Reporting Services (SSRS)</li><li>S&D Pro ERP Administration</li></ul></div>
+        <div class="box"><h3>UI/UX Design</h3><ul><li>Figma (Wireframing, Auto Layout, Prototyping)</li><li>Mobile & Web Interface Design</li></ul></div>
+        <div class="box"><h3>IT & Networking</h3><ul><li>System Administration & Troubleshooting</li><li>NS-3 Network Simulation (VANETs)</li></ul></div>
+    </div>
+</section>
+<section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="grid">
+        <div class="box"><span class="tag">.NET & Full-Stack</span><h3>E-Commerce Web Application</h3><ul><li>Engineered backend logic using <strong>.NET</strong> and <strong>C#</strong>.</li><li>Integrated SQL Server for inventory and order tracking.</li></ul></div>
+        <div class="box"><span class="tag">Embedded Systems</span><h3>Voice-Controlled Wheelchair</h3><ul><li>Built voice-command processing in Embedded C/C++.</li><li>Interfaced microcontrollers with motor drivers for navigation.</li></ul></div>
+        <div class="box"><span class="tag">UI/UX Design</span><h3>Delivery Tracking Mobile App</h3><ul><li>Designed Login & Live Tracking screens in <strong>Figma</strong>.</li><li>Created interactive prototypes with Auto Layout.</li></ul></div>
+        <div class="box"><span class="tag">BSc Thesis (NS-3)</span><h3>VANET Routing Protocols Study</h3><ul><li>Simulated vehicular network topologies in <strong>NS-3</strong> on Linux.</li><li>Analyzed throughput, packet delivery, and delay metrics.</li></ul></div>
+        <div class="box"><span class="tag">ERP & SQL</span><h3>Sales & Distribution Reporting</h3><ul><li>Automated SQL & SSRS reports integrated with S&D Pro.</li><li>Reduced manual reporting errors for commercial teams.</li></ul></div>
+    </div>
+</section>
+<section id="experience">
+    <h2>Experience & Education</h2>
+    <div class="box"><h3>IT Officer — Unilever Ethiopia PLC</h3><p style="color:var(--muted);font-size:0.9rem;">August 2024 – Present | Addis Ababa</p><ul><li>Administer S&D Pro ERP system and build automated SQL/SSRS reports.</li><li>Provide enterprise IT support and network troubleshooting.</li></ul></div>
+    <div class="box"><h3>Full-Stack Web Development — QIYAS Training</h3><p style="color:var(--muted);font-size:0.9rem;">Certification (Graduating Soon)</p></div>
+    <div class="box"><h3>BSc in Electrical & Computer Engineering — Debre Tabor University</h3><p style="color:var(--muted);font-size:0.9rem;">Graduated 2023</p></div>
+    <div class="box"><h3>Technical & IT Studies — IBT College</h3><p style="color:var(--muted);font-size:0.9rem;">Completed</p></div>
+</section>
+<section id="contact">
+    <div class="contact">
+        <h2>Get In Touch</h2>
+        <p style="color:#cbd5e1;margin-top:0.5rem;">Open to opportunities in Software Development, IT/ERP, and UI/UX Design.</p>
+        <div class="clinks">
+            <a href="mailto:muluyeberihun87@gmail.com">📧 muluyeberihun87@gmail.com</a>
+            <span>📞 +251 940 914 077</span>
+            <a href="https://github.com" target="_blank">💻 https://github.com</a>
+            <span>📍 Addis Ababa, Ethiopia</span>
+        </div>
+    </div>
+</section>
+<footer>&copy; 2026 Muluye Berihun. All rights reserved.</footer>
+</body>
+</html>
